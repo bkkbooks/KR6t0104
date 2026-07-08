@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0104/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0104/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0104_001-T.yaml, hash: 'sha256:3632774f0c6169706b6b75169ab4247c0c0dae51f744b79d72dd91bc18f7b127'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0104_001-T.markers.yaml, hash: 'sha256:fd06c4e93461caec91869a9a62fc787a02aeccde8932cfa9e03119492aa4cc21'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3576
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0104_T_001-0807b04.h.1
+    span:
+    - body
+    - 0
+    - 3576
+  label: 祕密壇都法大阿闍梨常念誦
+  type: section
+  level: 2
+metadata:
+  title: 祕密壇都法大阿闍梨常念誦生起
+  identifiers:
+    krp: KR6t0104
+    canon: T
+    vol: '75'
+    'no': '2405'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0104.xml
+  edition:
+    short: T
+hash: sha256:ef51b6952fde1b8e8d0d09e6bae7d7113d2eea78f065670e36194cf058d84f75
